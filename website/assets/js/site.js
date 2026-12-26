@@ -335,9 +335,17 @@
         else a.removeAttribute("aria-current");
       });
     }
+    var middle = "accueil";   // section crossing the middle of the screen
+    var atEnd = false;        // footer visible: the last section may be too short to reach the middle
+    function update() { setCurrent(atEnd ? "contacts" : middle); }
     var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { if (en.isIntersecting) setCurrent(en.target.id); });
+      entries.forEach(function (en) { if (en.isIntersecting) middle = en.target.id; });
+      update();
     }, { rootMargin: "-45% 0px -54% 0px" });
+    new IntersectionObserver(function (entries) {
+      atEnd = entries[entries.length - 1].isIntersecting;
+      update();
+    }).observe($(".footer p"));
     ["accueil", "realisations", "contacts"].forEach(function (id) {
       var s = document.getElementById(id);
       if (s) io.observe(s);

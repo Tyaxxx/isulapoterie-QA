@@ -1,6 +1,5 @@
 # Exports business-card/card.html into business-card/export/:
-#   card-front.png   85 x 55 mm at ~760 dpi (2550 x 1650 px), no bleed
-#   card-back.png    same, back side
+#   card.png   85 x 55 mm at ~760 dpi (2550 x 1650 px), no bleed
 # Needs a Chromium browser (Edge, Chrome or Brave).
 
 $ErrorActionPreference = 'Stop'
@@ -41,18 +40,13 @@ Remove-Item (Join-Path $out '*') -Force -ErrorAction SilentlyContinue
 Add-Type -AssemblyName System.Drawing
 $scale = 3
 $cardW = 850 * $scale; $cardH = 550 * $scale
-foreach ($side in 'front', 'back') {
-  $raw = Join-Path $out "raw-$side.png"
-  Invoke-Browser @("--screenshot=$raw", '--window-size=1000,700', "--force-device-scale-factor=$scale", "$url`?side=$side")
-  $src = [Drawing.Bitmap]::FromFile($raw)
-  $dst = $src.Clone((New-Object Drawing.Rectangle 0, 0, $cardW, $cardH), $src.PixelFormat)
-  $dst.Save((Join-Path $out "card-$side.png"), [Drawing.Imaging.ImageFormat]::Png)
-  $dst.Dispose(); $src.Dispose()
-  Remove-Item $raw
-}
+$raw = Join-Path $out 'raw.png'
+Invoke-Browser @("--screenshot=$raw", '--window-size=1000,700', "--force-device-scale-factor=$scale", "$url`?png")
+$src = [Drawing.Bitmap]::FromFile($raw)
+$dst = $src.Clone((New-Object Drawing.Rectangle 0, 0, $cardW, $cardH), $src.PixelFormat)
+$card = Join-Path $out 'card.png'
+$dst.Save($card, [Drawing.Imaging.ImageFormat]::Png)
+$dst.Dispose(); $src.Dispose()
+Remove-Item $raw
 
-foreach ($f in 'card-front.png', 'card-back.png') {
-  $p = Join-Path $out $f
-  if (Test-Path $p) { Write-Host ("OK      export\$f  ({0:N0} KB)" -f ((Get-Item $p).Length / 1KB)) }
-  else { Write-Host "Missing export\$f" }
-}
+Write-Host ("OK      export\card.png  ({0:N0} KB)" -f ((Get-Item $card).Length / 1KB))

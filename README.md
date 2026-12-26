@@ -27,15 +27,16 @@ To remove a photo, delete it from `photo-sources/` and run the `.bat` again: its
 katia_isula_poterie/
   README.md                this file
   update-photos.bat        double-click after every photo change
-  branding/                brand guide (README.md), logo/, textures/ (crackle masters)
+  branding/                brand guide (README.md), logo/, textures/ (crackle master)
   photo-comparison.html    generated: photos before / after (not versioned)
   photo-sources/           THE ORIGINAL PHOTOS: the only photo folder to edit
     README.txt             photo guide
     01-bols-coupelles/  02-plats/  03-vases/  04-autres-divers/
-  tools/                   PowerShell scripts (not part of the website)
+  tools/                   scripts (not part of the website)
     correct-photos.ps1     photo correction + SETTINGS block
     PhotoCorrection.cs     correction engine (C#, compiled at run time)
     generate-photos.ps1    generates website/photos/photos.js
+    generate-crackle.mjs   generates the crackle texture (Node.js)
     .cache/                generated: record of photos already corrected (not versioned)
   website/                 THE PUBLISHED SITE (this whole folder, and only this folder)
     index.html
@@ -114,10 +115,11 @@ Note: `photo-sources/` (the originals) is not versioned, so it never ends up in 
 
 ## For developers
 
-- **No build and no npm dependency.** The tools are Windows PowerShell 5.1 scripts. Their `.ps1`, `.bat` and `.cs` files stay **ASCII** (PowerShell 5.1 reads BOM-less `.ps1` files as ANSI); accented characters in output are built with `[char]0x00E9`. Generated files are written as UTF-8 without BOM.
+- **No build and no npm dependency.** The photo and card tools are Windows PowerShell 5.1 scripts. Their `.ps1`, `.bat` and `.cs` files stay **ASCII** (PowerShell 5.1 reads BOM-less `.ps1` files as ANSI); accented characters in output are built with `[char]0x00E9`. Generated files are written as UTF-8 without BOM.
 - `tools/PhotoCorrection.cs` is compiled on every run by `Add-Type` with Windows' **C# 5** compiler: no `$"..."` interpolation, no `?.`, no `nameof`.
 - The cache (`tools/.cache/state.json`) maps each published photo to the SHA-256 fingerprint of its source, the settings and the engine. Changing `PhotoCorrection.cs` or `SETTINGS` invalidates everything. `correct-photos.ps1 -All` forces a full recompute.
 - Both scripts take paths as parameters (`-SourceDir`, `-OutputDir`, `-StateFile`, `-ComparisonFile`; `-PhotosDir`, `-OutFile`), which the tests use.
+- **Browser cache**: after changing `style.css`, `site.js`, the crackle or the icons, raise the `?v=` number everywhere (`website/index.html` and the crackle URL in `style.css`), otherwise visitors keep the old version.
 - The website code (CSS classes, JS identifiers, comments) is in English; visible text, `aria-label`s and the URL anchors (`#accueil`, `#realisations`, `#contacts`, `#contenu`, category ids from folder names) stay in French.
 
 Tests (Node.js 20 or later, `node:test`, no dependency):
@@ -126,12 +128,14 @@ Tests (Node.js 20 or later, `node:test`, no dependency):
 node --test tests/
 ```
 
-`tests/generate-photos.test.mjs` tests the `photos.js` generator. `tests/correct-photos.test.mjs` tests the correction on synthetic images created by `tests/images.ps1`, then on the 42 real photos. `tests/intro-geometry.test.mjs` tests the intro's shatter geometry.
+`tests/generate-photos.test.mjs` tests the `photos.js` generator. `tests/correct-photos.test.mjs` tests the correction on synthetic images created by `tests/images.ps1`, then on the 42 real photos. `tests/generate-crackle.test.mjs` tests the crackle texture generator (seamless tile, no dangling crack, published copy identical to the master).
 
-### Intro animation
+### Crackle texture
 
-On every page load, a 3.5 s intro plays over the page: the logo cracks and shatters, the crackle texture and the "Isula / Poterie" wordmark appear, then the pieces fly out and the site is revealed. It cannot be skipped.
+The raku crackle behind the site is generated, always identical for a given seed:
 
-- A tiny script in `<head>` of `index.html` adds `html.intro-on` only if `prefers-reduced-motion` is not set (on Windows: Settings → Accessibility → Visual effects → Animation effects off means no intro).
-- `website/assets/js/intro.js` builds the shards (`shatter()`, deterministic: tune `seed`, `impact`, `rays`, `rings` defaults there) and removes the overlay when done. Timings are in the "Intro" section of `style.css`.
-- Failure is never visible: if `intro.js` fails to load (`onerror` on its script tag), throws, the logo symbol is missing or the crackle texture fails to load, the overlay is removed at once. A CSS backstop hides it after ~6 s if no script runs at all. A background tab skips it.
+```
+node tools/generate-crackle.mjs [seed]
+```
+
+It writes `crackle-light.svg` to `branding/textures/` (master) and `website/assets/images/` (published copy). Colours, patches, number of cracks, widths and the default seed are in the `SETTINGS` block at the top of the script. Usage rules: [`branding/README.md`](branding/README.md).
