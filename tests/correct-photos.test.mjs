@@ -171,6 +171,29 @@ test('incremental: nothing changed -> 0 processed and outputs untouched; only ch
   assert.equal(processed(correctOk(w, ['-All']).stdout), 3);
 });
 
+test('SETTINGS block: changing a value changes the published photo', () => {
+  const w = workspace();
+  makeImage(path.join(w.src, '01-cat', '01-a.jpg'), { backdrop: SCENES[0], pot: POT });
+  correctOk(w);
+  const file = path.join(w.out, '01-cat', '01-a.jpg');
+  const [usual] = [].concat(measure(file, [BACKDROP_ZONE]));
+
+  // Same script with a darker backdrop target, next to its engine
+  const tools = path.join(w.dir, 'tools');
+  fs.mkdirSync(tools);
+  fs.copyFileSync(path.join(ROOT, 'tools', 'PhotoCorrection.cs'), path.join(tools, 'PhotoCorrection.cs'));
+  const source = fs.readFileSync(SCRIPT, 'utf8');
+  const changed = source.replace(/(BackdropTarget\s*=\s*)235/, '$1200');
+  assert.notEqual(changed, source);
+  fs.writeFileSync(path.join(tools, 'correct-photos.ps1'), changed);
+  const r = ps(path.join(tools, 'correct-photos.ps1'), ['-SourceDir', w.src, '-OutputDir', w.out, '-StateFile', w.state, '-ComparisonFile', w.html]);
+  assert.equal(r.status, 0, r.stderr + r.stdout);
+  assert.match(r.stdout, /1 corrected/);
+  const [darker] = [].concat(measure(file, [BACKDROP_ZONE]));
+  assert.ok(Math.abs(usual.zones[0].g - 235) <= 4, JSON.stringify(usual));
+  assert.ok(Math.abs(darker.zones[0].g - 200) <= 4, JSON.stringify(darker));
+});
+
 test('fixed point: correcting an already corrected photo moves the backdrop by at most 2 levels', () => {
   const w = workspace();
   makeImage(path.join(w.src, '01-cat', '01-a.jpg'), { backdrop: [170, 165, 160], pot: POT, noise: true });

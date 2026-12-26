@@ -1,6 +1,6 @@
 # Business card
 
-85 × 55 mm, one side (see [`branding/README.md`](../branding/README.md)).
+85 × 55 mm, one side (see [`branding/README.md`](../README.md)).
 
 ## Edit
 
@@ -12,7 +12,7 @@ Double-click `card.html` to preview it in the browser. The dashed line is where 
 
 ## Export
 
-Double-click **`export-card.bat`**. It writes to `export/`:
+Double-click **`export-business-card.bat`** in the main folder. It writes to `export/`:
 
 | File | Use |
 |---|---|

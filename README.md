@@ -1,141 +1,84 @@
-# Isula Poterie — showcase website
+# Isula Poterie
 
-Showcase website for the Isula Poterie studio (bowls, small dishes, plates and vases in stoneware and earthenware). It is a **static** site: HTML, CSS and JavaScript, with no database, no build step and nothing to install. The "Réalisations" gallery is built from the photos stored in folders.
+Everything for the Isula Poterie website, logo and business card.
+You don't need any technical skills: most tasks are a **double-click** on one of the files below.
 
-The website itself is in French (it is written for French-speaking visitors). Everything else in this project (tools, folder names, documentation) is in English, except the photo category folders and photo file names, because they become the titles and captions visitors see.
+## What do you want to do?
 
-## Updating the photos (no developer skills needed)
+| I want to... | Double-click |
+|---|---|
+| Update the website after changing photos | **`update-photos`** |
+| Look at the website on this computer | **`preview-website`** |
+| Create the business card image | **`export-business-card`** |
+| Recreate the logo images | **`export-logos`** |
 
-1. Copy the photo into `photo-sources/<category>/`, for example `photo-sources/02-plats/`.
-2. Name it `NN-material.jpg`: `09-gres.jpg` becomes the 9th photo of the category, with the caption "Grès". The number sets the order; `faience` becomes "Faïence" and `gres` becomes "Grès".
-3. Double-click **`update-photos.bat`** (at the project root). The window shows a summary, for example:
-   ```
-   42 photos: 1 corrected, 41 unchanged, 0 deleted. Comparison: photo-comparison.html
-   4 categories, 42 photos — photos.js updated.
-   ```
-   "Warning" lines point to a name or a photo to check.
-4. Open **`photo-comparison.html`** (double-click) to see each photo before / after correction.
-5. Reload the website in the browser (F5).
+Windows may show the names with `.bat` at the end: it is the same file.
 
-To remove a photo, delete it from `photo-sources/` and run the `.bat` again: its copy disappears from the website. The full guide (categories, `title.txt`, order, formats) is in [`photo-sources/README.txt`](photo-sources/README.txt).
+**The first time**, Windows may say "Windows protected your PC". Click **More info**, then **Run anyway**.
 
-> Never edit `website/photos/` or `photos.js` by hand: they are rebuilt every time the `.bat` runs.
+## Add, replace or remove photos
 
-## Project layout
+1. Open the **`photo-sources`** folder, then the category: bowls (`01-bols-coupelles`), plates (`02-plats`), vases (`03-vases`) or other (`04-autres-divers`).
+2. **To add a photo**, copy it there and name it with a number and the material, for example `09-gres.jpg` or `10-faience.jpg`. The number sets its position on the page. The material becomes the caption.
+   **To remove a photo**, delete it from the folder. Keep a copy somewhere else if you may need it again.
+3. Go back to the main folder and double-click **`update-photos`**. Wait for the summary, then press any key.
+4. Double-click **`preview-website`** to check the result.
 
-```
-katia_isula_poterie/
-  README.md                this file
-  update-photos.bat        double-click after every photo change
-  branding/                brand guide (README.md), logo/, textures/ (crackle master)
-  photo-comparison.html    generated: photos before / after (not versioned)
-  photo-sources/           THE ORIGINAL PHOTOS: the only photo folder to edit
-    README.txt             photo guide
-    01-bols-coupelles/  02-plats/  03-vases/  04-autres-divers/
-  tools/                   scripts (not part of the website)
-    correct-photos.ps1     photo correction + SETTINGS block
-    PhotoCorrection.cs     correction engine (C#, compiled at run time)
-    generate-photos.ps1    generates website/photos/photos.js
-    generate-crackle.mjs   generates the crackle texture (Node.js)
-    .cache/                generated: record of photos already corrected (not versioned)
-  website/                 THE PUBLISHED SITE (this whole folder, and only this folder)
-    index.html
-    assets/                css/, js/site.js, fonts/, images/
-    photos/                generated: corrected copies + photos.js
-  tests/                   automated tests (developers)
-  archives/                zip archives, including the raw photos (not versioned)
-  business-card/           business card: card.html + export-card.bat (export/ not versioned)
-```
+The brightness of the photos is evened out automatically, and your originals are never changed. To compare before and after, double-click `photo-comparison`.
 
-## Automatic photo correction
+More help (new category, order, captions): open `README` in the `photo-sources` folder.
 
-The photos were taken at different times and in different light: some are dark, some bluish, some too bright. `update-photos.bat` gives them all the same light:
+## Put your changes online
 
-- **same backdrop**: the paper, measured along the edges of the photo, becomes the same very light grey (235 out of 255), perfectly neutral;
-- **true colours**: the correction is computed from the backdrop only, then applied to the whole photo. The ratios between the red, green and blue of the pieces do not change;
-- **protected highlights**: glaze highlights are softened below pure white instead of being blown out;
-- a gentle black point and soft contrast, identical for every photo.
+The steps above only change the website **on this computer**. To put it online, ask the person who manages the website to "push the changes to GitHub". The online version updates about a minute later:
 
-The photos in `photo-sources/` are **never modified**. The corrected copies go to `website/photos/`, rotated according to the camera orientation and stripped of metadata (EXIF, phone GPS position). Transparent areas of a PNG are filled with white. Only new or changed photos are recomputed. A photo removed from the sources is removed from the website. If `photo-sources/` is missing or empty, or if the source and output folders overlap, the tool stops without deleting anything.
+https://tyaxxx.github.io/isulapoterie-QA/
 
-**Turning the correction off for one photo**: add `.no-correction` before the extension, for example `07-gres.no-correction.jpg`. It is published as is, under the name `07-gres.jpg`.
+## Use the logo
 
-**Tuning the look**: at the top of `tools/correct-photos.ps1`, the `SETTINGS` block is commented. The main settings:
+Open **`branding`**, then **`logo`**:
 
-| Setting | Default | Effect |
+- **`png`** folder: for Word, email, Instagram and Facebook. If you are not sure, use this one.
+- **`svg`** folder: for a printer or a designer.
+
+| Logo | Use it on |
+|---|---|
+| `logo-full-navy` | a light background |
+| `logo-full-white` | a dark background or a photo |
+| `logo-symbol-...` | the symbol alone, without the name |
+| `logo-app-icon` | a profile picture |
+
+## Print or change the business card
+
+**To get the image**, double-click `export-business-card`. The folder with the finished card (`card.png`) opens by itself.
+
+**If the printer asks for a "bleed"** (extra margin around the card):
+
+1. Open `branding`, then `business-card`, and double-click `card.html`.
+2. Press **Ctrl + P** and choose **Save as PDF**.
+3. Send that PDF to the printer.
+
+**To change the name, email, website or Instagram:**
+
+1. In the same folder, right-click `card.html`, then **Open with** and **Notepad**.
+2. Near the end, change only the text on the lines marked `EDIT`. Save.
+3. Double-click `export-business-card` again.
+
+## What is in each folder?
+
+| Folder | What it is | Can I change it? |
 |---|---|---|
-| `BackdropTarget` | 235 | backdrop grey after correction (245 = whiter backdrop) |
-| `Strength` | 1.0 | 0 = no correction, 1 = full correction |
-| `WhiteBalance` | 1.0 | 0 = keep the backdrop tint, 1 = perfectly grey backdrop |
-| `Contrast` | 0.10 | gentle contrast below the backdrop (0 = none, 0.3 = strong) |
-| `GainMax` / `GainMin` | 4.0 / 0.7 | maximum brightening / darkening; beyond that, the photo is flagged |
-| `HighlightMax` | 250 | soft ceiling for highlights (255 = pure white) |
-| `Border` | 0.06 | width of the edge band where the backdrop is measured (at most 0.45) |
-| `JpegQuality` | 90 | quality of the published JPEGs |
+| `photo-sources` | Your original photos | **Yes**, this is where you work |
+| `branding` | Logo, colours, business card | Yes, to use the logo or edit the card |
+| `website` | The website itself | No, it is updated for you |
+| `tools`, `tests` | What makes the double-click files work | No |
+| `archives` | Backups | No, keep them |
 
-After a settings change, the next run recomputes every photo. Then check `photo-comparison.html`.
+## If something goes wrong
 
-## Previewing the site locally
+- **A photo does not appear:** check its name (`09-gres.jpg`: a number, a dash, no spaces or accents), then run `update-photos` again.
+- **A photo looks worse after the update:** add `.no-correction` to its name, for example `07-gres.no-correction.jpg`, then run `update-photos` again.
+- **The website looks unchanged:** press **Ctrl + F5** in the browser.
+- **A window shows an error:** take a screenshot of it and send it to the person who manages the website.
 
-Double-click `website/index.html`: the site works straight from the disk.
-
-For a preview identical to the web host, start a small server (Python installed) from the project root:
-
-```
-python -m http.server 8000 --directory website
-```
-
-then open http://localhost:8000.
-
-### On a phone (same Wi-Fi)
-
-1. Start the server above on the PC.
-2. Find the PC's address: in a command prompt, type `ipconfig` and note the "IPv4 Address" of the Wi-Fi adapter (for example `192.168.1.20`).
-3. On the phone, open `http://192.168.1.20:8000`.
-4. If Windows asks whether to allow Python through the firewall, allow it on **private networks**. Without this, the phone cannot connect.
-
-## Publishing on GitHub Pages
-
-GitHub Pages only publishes the repository root or its `/docs` folder, not `website/`. Three options (option 2 is set up: `.github/workflows/pages.yml`):
-
-1. **Rename `website/` to `docs/`** and choose "Deploy from a branch → /docs" in the Pages settings. Simplest, but the `website` paths in `tools/`, `tests/` and this README must then be updated.
-2. **A GitHub Actions workflow** that publishes the `website/` folder on every push (`actions/upload-pages-artifact` with `path: website`). Nothing needs renaming.
-3. **A separate repository** containing only the site (the contents of `website/`).
-
-Note: `photo-sources/` (the originals) is not versioned, so it never ends up in a public repository.
-
-## Files not versioned (`.gitignore`)
-
-- `photo-sources/` (except its `README.txt`): the originals, which may contain EXIF data and the phone's GPS position;
-- `archives/` and `business-card/export/`, plus `*.zip` and `*.psd`: heavy working files, outside the website;
-- `photo-comparison.html` and `tools/.cache/`: generated on each PC and rebuilt on the next run;
-- editor and system files (`.claude/`, `.vscode/`, `Thumbs.db`, `desktop.ini`…).
-
-`website/photos/` and `photos.js` **are** versioned: a clone of the repository contains the site ready to publish, but not the originals.
-
-## For developers
-
-- **No build and no npm dependency.** The photo and card tools are Windows PowerShell 5.1 scripts. Their `.ps1`, `.bat` and `.cs` files stay **ASCII** (PowerShell 5.1 reads BOM-less `.ps1` files as ANSI); accented characters in output are built with `[char]0x00E9`. Generated files are written as UTF-8 without BOM.
-- `tools/PhotoCorrection.cs` is compiled on every run by `Add-Type` with Windows' **C# 5** compiler: no `$"..."` interpolation, no `?.`, no `nameof`.
-- The cache (`tools/.cache/state.json`) maps each published photo to the SHA-256 fingerprint of its source, the settings and the engine. Changing `PhotoCorrection.cs` or `SETTINGS` invalidates everything. `correct-photos.ps1 -All` forces a full recompute.
-- Both scripts take paths as parameters (`-SourceDir`, `-OutputDir`, `-StateFile`, `-ComparisonFile`; `-PhotosDir`, `-OutFile`), which the tests use.
-- **Browser cache**: after changing `style.css`, `site.js`, the crackle or the icons, raise the `?v=` number everywhere (`website/index.html` and the crackle URL in `style.css`), otherwise visitors keep the old version.
-- The website code (CSS classes, JS identifiers, comments) is in English; visible text, `aria-label`s and the URL anchors (`#accueil`, `#realisations`, `#contacts`, `#contenu`, category ids from folder names) stay in French.
-
-Tests (Node.js 20 or later, `node:test`, no dependency):
-
-```
-node --test tests/
-```
-
-`tests/generate-photos.test.mjs` tests the `photos.js` generator. `tests/correct-photos.test.mjs` tests the correction on synthetic images created by `tests/images.ps1`, then on the 42 real photos. `tests/generate-crackle.test.mjs` tests the crackle texture generator (seamless tile, no dangling crack, published copy identical to the master).
-
-### Crackle texture
-
-The raku crackle behind the site is generated, always identical for a given seed:
-
-```
-node tools/generate-crackle.mjs [seed]
-```
-
-It writes `crackle-light.svg` to `branding/textures/` (master) and `website/assets/images/` (published copy). Colours, patches, number of cracks, widths and the default seed are in the `SETTINGS` block at the top of the script. Usage rules: [`branding/README.md`](branding/README.md).
+*For developers: see [`tools/DEVELOPERS.md`](tools/DEVELOPERS.md).*

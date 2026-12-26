@@ -1,6 +1,6 @@
 # --- Outside the website (not published) ---
 archives/
-business-card/export/
+branding/business-card/export/
 
 # --- Original photos (may contain EXIF/GPS; the site uses the cleaned copies in website/photos/) ---
 photo-sources/*

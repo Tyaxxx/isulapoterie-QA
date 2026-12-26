@@ -244,10 +244,10 @@ $enginePath = Join-Path $here 'PhotoCorrection.cs'
 if (-not ('Isula.PhotoCorrection' -as [type])) {
   Add-Type -TypeDefinition ([IO.File]::ReadAllText($enginePath)) -ReferencedAssemblies System.Drawing
 }
-$settings = New-Object Isula.Settings
+$engineSettings = New-Object Isula.Settings   # not "$settings": PowerShell ignores case, it would erase $SETTINGS
 $lines = New-Object System.Collections.Generic.List[string]
 foreach ($k in @($SETTINGS.Keys | Sort-Object)) {
-  $settings.$k = $SETTINGS[$k]
+  $engineSettings.$k = $SETTINGS[$k]
   $lines.Add($k + '=' + ([double]$SETTINGS[$k]).ToString('R', $inv))
 }
 $fp = New-Object System.Collections.Generic.List[byte]
@@ -303,7 +303,7 @@ foreach ($p in $plan) {
       $entry = [ordered]@{ source = $p.SourceRel; key = $key; outputSha256 = ''; correct = $false; copy = $true
         backdrop = $null; backdropAfter = $null; gains = $null; width = 0; height = 0; flags = @('no correction'); warning = $null }
     } else {
-      $res = [Isula.PhotoCorrection]::Process($p.Source, $p.Output, $settings, $p.Correct)
+      $res = [Isula.PhotoCorrection]::Process($p.Source, $p.Output, $engineSettings, $p.Correct)
       $flags = New-Object System.Collections.Generic.List[string]
       if (-not $p.Correct) { $flags.Add('no correction') }
       elseif (-not $res.BackdropDetected) { $flags.Add('backdrop not detected') }

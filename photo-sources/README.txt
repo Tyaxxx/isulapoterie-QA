@@ -107,5 +107,5 @@ The first time, Windows may show "Windows protected your PC": click
 - Photograph the pieces on the same light paper, without letting them
   touch the edges of the photo: the correction measures the backdrop along
   the edges.
-- After an update, upload the whole "website" folder to the web host (not
-  only the new photos).
+- An update only changes the website on this computer. To put it online, see
+  "Put your changes online" in README.md, in the main folder.
