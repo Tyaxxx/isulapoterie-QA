@@ -581,6 +581,35 @@
                                                                    ],
                                                          "warning":  null
                                                      },
+                   "01-bols-coupelles/21-gres.jpg":  {
+                                                         "source":  "01-bols-coupelles/21-gres.jpg",
+                                                         "key":  "6e4f00d17ba987ccc5dda35062f405d0c2704b7f5938555c0fced2b0d2f77653|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                         "outputSha256":  "4ca93d7061015ba963764ced9034e2cc707713f9b96e85b078fa9b2f5fe1394b",
+                                                         "correct":  true,
+                                                         "copy":  false,
+                                                         "backdrop":  [
+                                                                          188,
+                                                                          188,
+                                                                          191
+                                                                      ],
+                                                         "backdropAfter":  [
+                                                                               234,
+                                                                               234,
+                                                                               233
+                                                                           ],
+                                                         "gains":  [
+                                                                       1.675,
+                                                                       1.675,
+                                                                       1.616
+                                                                   ],
+                                                         "blackRemoved":  20,
+                                                         "width":  1024,
+                                                         "height":  768,
+                                                         "flags":  [
+
+                                                                   ],
+                                                         "warning":  null
+                                                     },
                    "02-plats/01-gres.jpg":  {
                                                 "source":  "02-plats/01-gres.jpg",
                                                 "key":  "01e1aa38491f042e979d9a1719a56413f94d5a79956f39c5925404413115dae8|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
@@ -1189,35 +1218,6 @@
 
                                                                   ],
                                                         "warning":  null
-                                                    },
-                   "05-test/01-gresblabla.jpg":  {
-                                                     "source":  "05-test/01-gresblabla.jpg",
-                                                     "key":  "6e4f00d17ba987ccc5dda35062f405d0c2704b7f5938555c0fced2b0d2f77653|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
-                                                     "outputSha256":  "4ca93d7061015ba963764ced9034e2cc707713f9b96e85b078fa9b2f5fe1394b",
-                                                     "correct":  true,
-                                                     "copy":  false,
-                                                     "backdrop":  [
-                                                                      188,
-                                                                      188,
-                                                                      191
-                                                                  ],
-                                                     "backdropAfter":  [
-                                                                           234,
-                                                                           234,
-                                                                           233
-                                                                       ],
-                                                     "gains":  [
-                                                                   1.675,
-                                                                   1.675,
-                                                                   1.616
-                                                               ],
-                                                     "blackRemoved":  20,
-                                                     "width":  1024,
-                                                     "height":  768,
-                                                     "flags":  [
-
-                                                               ],
-                                                     "warning":  null
-                                                 }
+                                                    }
                }
 }
