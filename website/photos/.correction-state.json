@@ -1,0 +1,1223 @@
+{
+    "version":  1,
+    "photos":  {
+                   "01-bols-coupelles/01-faience.jpg":  {
+                                                            "source":  "01-bols-coupelles/01-faience.jpg",
+                                                            "key":  "bf1b73af464262fc42a10d7d3aee0c4fcb76228ea6318a5a078b00c87b3e6263|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                            "outputSha256":  "3ccea558c7476425ee936c16e096a47506fcaf6e4f0881e6627817c14ea1ec2d",
+                                                            "correct":  true,
+                                                            "copy":  false,
+                                                            "backdrop":  [
+                                                                             220,
+                                                                             220,
+                                                                             222
+                                                                         ],
+                                                            "backdropAfter":  [
+                                                                                  235,
+                                                                                  235,
+                                                                                  235
+                                                                              ],
+                                                            "gains":  [
+                                                                          1.165,
+                                                                          1.165,
+                                                                          1.142
+                                                                      ],
+                                                            "blackRemoved":  9.5,
+                                                            "width":  1024,
+                                                            "height":  768,
+                                                            "flags":  [
+
+                                                                      ],
+                                                            "warning":  null
+                                                        },
+                   "01-bols-coupelles/02-faience.jpg":  {
+                                                            "source":  "01-bols-coupelles/02-faience.jpg",
+                                                            "key":  "2bf346a1c8387add177a548feb5d004a9301102a704f3dda4d06e0fc90f96ff4|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                            "outputSha256":  "659f2b9f361432b73e61abcc3aaa8a834e667dc3a2d6503c129682e12b16eaba",
+                                                            "correct":  true,
+                                                            "copy":  false,
+                                                            "backdrop":  [
+                                                                             221,
+                                                                             217,
+                                                                             216
+                                                                         ],
+                                                            "backdropAfter":  [
+                                                                                  234,
+                                                                                  235,
+                                                                                  235
+                                                                              ],
+                                                            "gains":  [
+                                                                          1.156,
+                                                                          1.205,
+                                                                          1.217
+                                                                      ],
+                                                            "blackRemoved":  13.5,
+                                                            "width":  1024,
+                                                            "height":  768,
+                                                            "flags":  [
+
+                                                                      ],
+                                                            "warning":  null
+                                                        },
+                   "01-bols-coupelles/03-faience.jpg":  {
+                                                            "source":  "01-bols-coupelles/03-faience.jpg",
+                                                            "key":  "7527cc3f210f40716f7e0700372ddd0c87852b34382aa5c83b2b10fcc43ad4e3|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                            "outputSha256":  "f41e8bce1a023492aac7021977a115aaf5ed17a05e9ecd26ccb83d814519278f",
+                                                            "correct":  true,
+                                                            "copy":  false,
+                                                            "backdrop":  [
+                                                                             195,
+                                                                             196,
+                                                                             197
+                                                                         ],
+                                                            "backdropAfter":  [
+                                                                                  234,
+                                                                                  234,
+                                                                                  235
+                                                                              ],
+                                                            "gains":  [
+                                                                          1.523,
+                                                                          1.505,
+                                                                          1.488
+                                                                      ],
+                                                            "blackRemoved":  0.5,
+                                                            "width":  1024,
+                                                            "height":  768,
+                                                            "flags":  [
+
+                                                                      ],
+                                                            "warning":  null
+                                                        },
+                   "01-bols-coupelles/04-faience.jpg":  {
+                                                            "source":  "01-bols-coupelles/04-faience.jpg",
+                                                            "key":  "6e22b87fd175011166fd8e950153acffff6279c7f2be22915c028baa95c69318|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                            "outputSha256":  "beb41cfb104313f1a134ad1774be71cef851eaed4dd32ecb2b828bd3c0e131f7",
+                                                            "correct":  true,
+                                                            "copy":  false,
+                                                            "backdrop":  [
+                                                                             250,
+                                                                             250,
+                                                                             251
+                                                                         ],
+                                                            "backdropAfter":  [
+                                                                                  235,
+                                                                                  235,
+                                                                                  235
+                                                                              ],
+                                                            "gains":  [
+                                                                          0.869,
+                                                                          0.869,
+                                                                          0.862
+                                                                      ],
+                                                            "blackRemoved":  1.5,
+                                                            "width":  1024,
+                                                            "height":  768,
+                                                            "flags":  [
+
+                                                                      ],
+                                                            "warning":  null
+                                                        },
+                   "01-bols-coupelles/05-gres.jpg":  {
+                                                         "source":  "01-bols-coupelles/05-gres.jpg",
+                                                         "key":  "a49ee91ef6f2602582cdd4eca2a6b06a29868ac4d8263c5095b31fc9cedbf0bc|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                         "outputSha256":  "a0524d04d9f33ee29b62d5d685a85c23dabfa713ece847e778657ecc41ce526e",
+                                                         "correct":  true,
+                                                         "copy":  false,
+                                                         "backdrop":  [
+                                                                          183,
+                                                                          181,
+                                                                          181
+                                                                      ],
+                                                         "backdropAfter":  [
+                                                                               234,
+                                                                               234,
+                                                                               234
+                                                                           ],
+                                                         "gains":  [
+                                                                       1.781,
+                                                                       1.826,
+                                                                       1.826
+                                                                   ],
+                                                         "blackRemoved":  20,
+                                                         "width":  1024,
+                                                         "height":  768,
+                                                         "flags":  [
+
+                                                                   ],
+                                                         "warning":  null
+                                                     },
+                   "01-bols-coupelles/06-gres.jpg":  {
+                                                         "source":  "01-bols-coupelles/06-gres.jpg",
+                                                         "key":  "2b9e56ea209ca3a44e1fb81362b417bd4dcbeea3970414ceddd8709fa0bd3987|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                         "outputSha256":  "93042779eec6efbaaeb7e7eb0a3e3de983cfe09caf2579b8bc9cd54b45171c9e",
+                                                         "correct":  true,
+                                                         "copy":  false,
+                                                         "backdrop":  [
+                                                                          202,
+                                                                          200,
+                                                                          203
+                                                                      ],
+                                                         "backdropAfter":  [
+                                                                               235,
+                                                                               236,
+                                                                               234
+                                                                           ],
+                                                         "gains":  [
+                                                                       1.423,
+                                                                       1.456,
+                                                                       1.408
+                                                                   ],
+                                                         "blackRemoved":  20,
+                                                         "width":  1024,
+                                                         "height":  768,
+                                                         "flags":  [
+
+                                                                   ],
+                                                         "warning":  null
+                                                     },
+                   "01-bols-coupelles/07-gres.jpg":  {
+                                                         "source":  "01-bols-coupelles/07-gres.jpg",
+                                                         "key":  "464e2898d04323f37465a2cf4068d6865e34a348b70153df1c5fd6d3ad0149d1|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                         "outputSha256":  "17b2dce97ba19238a37c5b0ca68dac672d85ba3a6fa312875b2cb557d7a05eb9",
+                                                         "correct":  true,
+                                                         "copy":  false,
+                                                         "backdrop":  [
+                                                                          218,
+                                                                          218,
+                                                                          222
+                                                                      ],
+                                                         "backdropAfter":  [
+                                                                               235,
+                                                                               235,
+                                                                               234
+                                                                           ],
+                                                         "gains":  [
+                                                                       1.186,
+                                                                       1.186,
+                                                                       1.139
+                                                                   ],
+                                                         "blackRemoved":  2.5,
+                                                         "width":  1024,
+                                                         "height":  768,
+                                                         "flags":  [
+
+                                                                   ],
+                                                         "warning":  null
+                                                     },
+                   "01-bols-coupelles/08-gres.jpg":  {
+                                                         "source":  "01-bols-coupelles/08-gres.jpg",
+                                                         "key":  "c3866ba8bc9d24f963745017af49904850155f04f9613ae4552701611f708bfd|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                         "outputSha256":  "66975e0182c8673391f47dc9852c8b0194d964fb9f42dee517a55c4b08b9bc14",
+                                                         "correct":  true,
+                                                         "copy":  false,
+                                                         "backdrop":  [
+                                                                          210,
+                                                                          209,
+                                                                          209
+                                                                      ],
+                                                         "backdropAfter":  [
+                                                                               236,
+                                                                               236,
+                                                                               236
+                                                                           ],
+                                                         "gains":  [
+                                                                       1.291,
+                                                                       1.305,
+                                                                       1.305
+                                                                   ],
+                                                         "blackRemoved":  3,
+                                                         "width":  1024,
+                                                         "height":  768,
+                                                         "flags":  [
+
+                                                                   ],
+                                                         "warning":  null
+                                                     },
+                   "01-bols-coupelles/09-faience.jpg":  {
+                                                            "source":  "01-bols-coupelles/09-faience.jpg",
+                                                            "key":  "2a3248a2063b5e0e23333458d4507f0a7665a96f289f3ea500edd4c0523506ec|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                            "outputSha256":  "404c79b40ba9f9faac3a5c8f155331d5e1f49243d24e31cf70e4bb9afd7caf1b",
+                                                            "correct":  true,
+                                                            "copy":  false,
+                                                            "backdrop":  [
+                                                                             182,
+                                                                             182,
+                                                                             183
+                                                                         ],
+                                                            "backdropAfter":  [
+                                                                                  235,
+                                                                                  235,
+                                                                                  235
+                                                                              ],
+                                                            "gains":  [
+                                                                          1.789,
+                                                                          1.789,
+                                                                          1.768
+                                                                      ],
+                                                            "blackRemoved":  11.5,
+                                                            "width":  1024,
+                                                            "height":  768,
+                                                            "flags":  [
+
+                                                                      ],
+                                                            "warning":  null
+                                                        },
+                   "01-bols-coupelles/10-faience.jpg":  {
+                                                            "source":  "01-bols-coupelles/10-faience.jpg",
+                                                            "key":  "32152397eeee365f2941f91f2785e2523f1d464ae6ed8e3d1e1903bd44b7e320|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                            "outputSha256":  "e5d78c5cf26de9fdd9180df596853a4031dbf996f9646d2d4052cbe70fee2c59",
+                                                            "correct":  true,
+                                                            "copy":  false,
+                                                            "backdrop":  [
+                                                                             198,
+                                                                             198,
+                                                                             205
+                                                                         ],
+                                                            "backdropAfter":  [
+                                                                                  235,
+                                                                                  235,
+                                                                                  234
+                                                                              ],
+                                                            "gains":  [
+                                                                          1.478,
+                                                                          1.478,
+                                                                          1.367
+                                                                      ],
+                                                            "blackRemoved":  9,
+                                                            "width":  1024,
+                                                            "height":  768,
+                                                            "flags":  [
+
+                                                                      ],
+                                                            "warning":  null
+                                                        },
+                   "01-bols-coupelles/11-gres.jpg":  {
+                                                         "source":  "01-bols-coupelles/11-gres.jpg",
+                                                         "key":  "964fb8ae21c19ee980759d0ec2533bb3d97363ef7b0a5776ab1983d914af1252|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                         "outputSha256":  "cbe21d87bb08b4b76e90c3220e52d818b2fa8b15788e450d18e0b045d9c8399c",
+                                                         "correct":  true,
+                                                         "copy":  false,
+                                                         "backdrop":  [
+                                                                          209,
+                                                                          207,
+                                                                          206
+                                                                      ],
+                                                         "backdropAfter":  [
+                                                                               236,
+                                                                               236,
+                                                                               235
+                                                                           ],
+                                                         "gains":  [
+                                                                       1.309,
+                                                                       1.338,
+                                                                       1.352
+                                                                   ],
+                                                         "blackRemoved":  9.5,
+                                                         "width":  1024,
+                                                         "height":  768,
+                                                         "flags":  [
+
+                                                                   ],
+                                                         "warning":  null
+                                                     },
+                   "01-bols-coupelles/12-gres.jpg":  {
+                                                         "source":  "01-bols-coupelles/12-gres.jpg",
+                                                         "key":  "2d05de455fbf5a18857cb5a7b755fb7f5b30634a7f89ec3974dd8c093cbfcf16|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                         "outputSha256":  "436e06cb203f51947cf752a43da67ec8778f2058cdcf26ded8f11a3a6570304c",
+                                                         "correct":  true,
+                                                         "copy":  false,
+                                                         "backdrop":  [
+                                                                          189,
+                                                                          187,
+                                                                          185
+                                                                      ],
+                                                         "backdropAfter":  [
+                                                                               234,
+                                                                               235,
+                                                                               236
+                                                                           ],
+                                                         "gains":  [
+                                                                       1.64,
+                                                                       1.68,
+                                                                       1.721
+                                                                   ],
+                                                         "blackRemoved":  8,
+                                                         "width":  1024,
+                                                         "height":  768,
+                                                         "flags":  [
+
+                                                                   ],
+                                                         "warning":  null
+                                                     },
+                   "01-bols-coupelles/13-faience.jpg":  {
+                                                            "source":  "01-bols-coupelles/13-faience.jpg",
+                                                            "key":  "7cc006e8d51b7c4a191142005b6c1cf7bb2890989fae052fe0429d2f81c1ab93|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                            "outputSha256":  "7e2db40d343d90728fa3d00a474961456f0cddaeeb38e34ced277323017cd89f",
+                                                            "correct":  true,
+                                                            "copy":  false,
+                                                            "backdrop":  [
+                                                                             160,
+                                                                             160,
+                                                                             161
+                                                                         ],
+                                                            "backdropAfter":  [
+                                                                                  234,
+                                                                                  234,
+                                                                                  235
+                                                                              ],
+                                                            "gains":  [
+                                                                          2.369,
+                                                                          2.369,
+                                                                          2.337
+                                                                      ],
+                                                            "blackRemoved":  3,
+                                                            "width":  1024,
+                                                            "height":  768,
+                                                            "flags":  [
+
+                                                                      ],
+                                                            "warning":  null
+                                                        },
+                   "01-bols-coupelles/14-faience.jpg":  {
+                                                            "source":  "01-bols-coupelles/14-faience.jpg",
+                                                            "key":  "fee2e210784a7e12e1d809facf4c50f26d6c7e2c6e2981083b9ded8a2b43aae8|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                            "outputSha256":  "9b1b3903e66aeb96eb51691d48f82ad3b740547ba78eee4db0d75366d42c9c92",
+                                                            "correct":  true,
+                                                            "copy":  false,
+                                                            "backdrop":  [
+                                                                             227,
+                                                                             226,
+                                                                             230
+                                                                         ],
+                                                            "backdropAfter":  [
+                                                                                  236,
+                                                                                  236,
+                                                                                  235
+                                                                              ],
+                                                            "gains":  [
+                                                                          1.089,
+                                                                          1.1,
+                                                                          1.057
+                                                                      ],
+                                                            "blackRemoved":  16.5,
+                                                            "width":  1024,
+                                                            "height":  768,
+                                                            "flags":  [
+
+                                                                      ],
+                                                            "warning":  null
+                                                        },
+                   "01-bols-coupelles/15-faience.jpg":  {
+                                                            "source":  "01-bols-coupelles/15-faience.jpg",
+                                                            "key":  "64af294c16f01ba2af06310be968c5e1c917027bb4b67ce7b31db83706b90b0c|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                            "outputSha256":  "7ed9b61ad7eaca84381d0c413a7590cf2a1ac2408b91f7e8454327d8e40dc29b",
+                                                            "correct":  true,
+                                                            "copy":  false,
+                                                            "backdrop":  [
+                                                                             192,
+                                                                             191,
+                                                                             190
+                                                                         ],
+                                                            "backdropAfter":  [
+                                                                                  235,
+                                                                                  235,
+                                                                                  234
+                                                                              ],
+                                                            "gains":  [
+                                                                          1.597,
+                                                                          1.616,
+                                                                          1.636
+                                                                      ],
+                                                            "blackRemoved":  20,
+                                                            "width":  1024,
+                                                            "height":  768,
+                                                            "flags":  [
+
+                                                                      ],
+                                                            "warning":  null
+                                                        },
+                   "01-bols-coupelles/16-gres.jpg":  {
+                                                         "source":  "01-bols-coupelles/16-gres.jpg",
+                                                         "key":  "5592fa461b0bd05c6d4b893bf679ed575993eb4f4e38c99071f05f7909bb3d37|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                         "outputSha256":  "675c541560f41c55e4d51c02115f44381c370d7ff26ae7d312d0680ccb8dfc98",
+                                                         "correct":  true,
+                                                         "copy":  false,
+                                                         "backdrop":  [
+                                                                          211,
+                                                                          210,
+                                                                          211
+                                                                      ],
+                                                         "backdropAfter":  [
+                                                                               235,
+                                                                               235,
+                                                                               236
+                                                                           ],
+                                                         "gains":  [
+                                                                       1.277,
+                                                                       1.291,
+                                                                       1.277
+                                                                   ],
+                                                         "blackRemoved":  3,
+                                                         "width":  1024,
+                                                         "height":  768,
+                                                         "flags":  [
+
+                                                                   ],
+                                                         "warning":  null
+                                                     },
+                   "01-bols-coupelles/17-faience.jpg":  {
+                                                            "source":  "01-bols-coupelles/17-faience.jpg",
+                                                            "key":  "454bf0c113f74ff44e0c527a6eca66c8457c687be00b232e74ae89542ec9b1c9|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                            "outputSha256":  "e1dc690f4a18982480daba2f174adf492e7c6161ed1526cd36fcfb7829289f78",
+                                                            "correct":  true,
+                                                            "copy":  false,
+                                                            "backdrop":  [
+                                                                             192,
+                                                                             192,
+                                                                             193
+                                                                         ],
+                                                            "backdropAfter":  [
+                                                                                  235,
+                                                                                  235,
+                                                                                  235
+                                                                              ],
+                                                            "gains":  [
+                                                                          1.586,
+                                                                          1.586,
+                                                                          1.568
+                                                                      ],
+                                                            "blackRemoved":  11,
+                                                            "width":  1024,
+                                                            "height":  768,
+                                                            "flags":  [
+
+                                                                      ],
+                                                            "warning":  null
+                                                        },
+                   "01-bols-coupelles/18-faience.jpg":  {
+                                                            "source":  "01-bols-coupelles/18-faience.jpg",
+                                                            "key":  "71035902d59dc1a4aaa7a9a9bdd98b1bed5bd9ccb6eed25b2c424e07e6db80dd|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                            "outputSha256":  "393794441907535626ec058c91f5172b6f974e2ad166d4d712f1da0a7aebf1a1",
+                                                            "correct":  true,
+                                                            "copy":  false,
+                                                            "backdrop":  [
+                                                                             205,
+                                                                             205,
+                                                                             205
+                                                                         ],
+                                                            "backdropAfter":  [
+                                                                                  235,
+                                                                                  236,
+                                                                                  235
+                                                                              ],
+                                                            "gains":  [
+                                                                          1.377,
+                                                                          1.377,
+                                                                          1.377
+                                                                      ],
+                                                            "blackRemoved":  20,
+                                                            "width":  1024,
+                                                            "height":  768,
+                                                            "flags":  [
+
+                                                                      ],
+                                                            "warning":  null
+                                                        },
+                   "01-bols-coupelles/19-faience.jpg":  {
+                                                            "source":  "01-bols-coupelles/19-faience.jpg",
+                                                            "key":  "a35789a2ce475a4b89f85c336d1ab4326ad28ea3c3fc80b9ccf05458fced476b|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                            "outputSha256":  "370c7b1640845de82dc9dafe4820b83ea16adfe2306911035b213dcd66afaaf8",
+                                                            "correct":  true,
+                                                            "copy":  false,
+                                                            "backdrop":  [
+                                                                             176,
+                                                                             177,
+                                                                             179
+                                                                         ],
+                                                            "backdropAfter":  [
+                                                                                  235,
+                                                                                  234,
+                                                                                  236
+                                                                              ],
+                                                            "gains":  [
+                                                                          1.933,
+                                                                          1.909,
+                                                                          1.861
+                                                                      ],
+                                                            "blackRemoved":  14,
+                                                            "width":  1024,
+                                                            "height":  768,
+                                                            "flags":  [
+
+                                                                      ],
+                                                            "warning":  null
+                                                        },
+                   "01-bols-coupelles/20-gres.jpg":  {
+                                                         "source":  "01-bols-coupelles/20-gres.jpg",
+                                                         "key":  "4a6ad3ee520f89be94b09907f6ad70e7c2001bc663061f52b1e24a8563025599|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                         "outputSha256":  "404f6f14a8bf30e3c3085a3d1b48c73e08703095c6a3913857e87bc375caad3e",
+                                                         "correct":  true,
+                                                         "copy":  false,
+                                                         "backdrop":  [
+                                                                          176,
+                                                                          176,
+                                                                          179
+                                                                      ],
+                                                         "backdropAfter":  [
+                                                                               236,
+                                                                               236,
+                                                                               236
+                                                                           ],
+                                                         "gains":  [
+                                                                       1.931,
+                                                                       1.931,
+                                                                       1.859
+                                                                   ],
+                                                         "blackRemoved":  12.5,
+                                                         "width":  1024,
+                                                         "height":  768,
+                                                         "flags":  [
+
+                                                                   ],
+                                                         "warning":  null
+                                                     },
+                   "01-bols-coupelles/21-gres.jpg":  {
+                                                         "source":  "01-bols-coupelles/21-gres.jpg",
+                                                         "key":  "6e4f00d17ba987ccc5dda35062f405d0c2704b7f5938555c0fced2b0d2f77653|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                         "outputSha256":  "4ca93d7061015ba963764ced9034e2cc707713f9b96e85b078fa9b2f5fe1394b",
+                                                         "correct":  true,
+                                                         "copy":  false,
+                                                         "backdrop":  [
+                                                                          188,
+                                                                          188,
+                                                                          191
+                                                                      ],
+                                                         "backdropAfter":  [
+                                                                               234,
+                                                                               234,
+                                                                               233
+                                                                           ],
+                                                         "gains":  [
+                                                                       1.675,
+                                                                       1.675,
+                                                                       1.616
+                                                                   ],
+                                                         "blackRemoved":  20,
+                                                         "width":  1024,
+                                                         "height":  768,
+                                                         "flags":  [
+
+                                                                   ],
+                                                         "warning":  null
+                                                     },
+                   "02-plats/01-gres.jpg":  {
+                                                "source":  "02-plats/01-gres.jpg",
+                                                "key":  "01e1aa38491f042e979d9a1719a56413f94d5a79956f39c5925404413115dae8|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                "outputSha256":  "c174dcc244ed50bc31a88b2ca769b376891bf2a6272d1c95bb13e5856d2b5b22",
+                                                "correct":  true,
+                                                "copy":  false,
+                                                "backdrop":  [
+                                                                 167,
+                                                                 166,
+                                                                 173
+                                                             ],
+                                                "backdropAfter":  [
+                                                                      234,
+                                                                      235,
+                                                                      234
+                                                                  ],
+                                                "gains":  [
+                                                              2.189,
+                                                              2.219,
+                                                              2.022
+                                                          ],
+                                                "blackRemoved":  20,
+                                                "width":  1024,
+                                                "height":  768,
+                                                "flags":  [
+
+                                                          ],
+                                                "warning":  null
+                                            },
+                   "02-plats/02-gres.jpg":  {
+                                                "source":  "02-plats/02-gres.jpg",
+                                                "key":  "753003507362a4b58cb455dfba96c38efb24dd25e40bd692ce75d0ea96c97b89|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                "outputSha256":  "44eee4a12a119f79fed98c27cbf329430ea9c6ff4acc5a0918193ed008ecfb41",
+                                                "correct":  true,
+                                                "copy":  false,
+                                                "backdrop":  [
+                                                                 237,
+                                                                 237,
+                                                                 237
+                                                             ],
+                                                "backdropAfter":  [
+                                                                      236,
+                                                                      236,
+                                                                      235
+                                                                  ],
+                                                "gains":  [
+                                                              0.989,
+                                                              0.989,
+                                                              0.989
+                                                          ],
+                                                "blackRemoved":  20,
+                                                "width":  1024,
+                                                "height":  768,
+                                                "flags":  [
+
+                                                          ],
+                                                "warning":  null
+                                            },
+                   "02-plats/03-faience.jpg":  {
+                                                   "source":  "02-plats/03-faience.jpg",
+                                                   "key":  "5199cff41b5f87697145199c2832627842de9c4a23d58151290373d893ddf698|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                   "outputSha256":  "5d4b463b2898dd1f382d483c3d137fb497a31cda15bbae28f8aa25925bff3d50",
+                                                   "correct":  true,
+                                                   "copy":  false,
+                                                   "backdrop":  [
+                                                                    134,
+                                                                    134,
+                                                                    135
+                                                                ],
+                                                   "backdropAfter":  [
+                                                                         235,
+                                                                         235,
+                                                                         236
+                                                                     ],
+                                                   "gains":  [
+                                                                 3.516,
+                                                                 3.516,
+                                                                 3.459
+                                                             ],
+                                                   "blackRemoved":  7,
+                                                   "width":  1024,
+                                                   "height":  768,
+                                                   "flags":  [
+
+                                                             ],
+                                                   "warning":  null
+                                               },
+                   "02-plats/04-faience.jpg":  {
+                                                   "source":  "02-plats/04-faience.jpg",
+                                                   "key":  "b0c35e11d35c42f2c9e3397af936d1553574ffeb17436787bef790b2f99a1d8c|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                   "outputSha256":  "6f77728da397d62a5012e2741dfec812be9491c6bb8223bd1433e150f799579e",
+                                                   "correct":  true,
+                                                   "copy":  false,
+                                                   "backdrop":  [
+                                                                    143,
+                                                                    143,
+                                                                    144
+                                                                ],
+                                                   "backdropAfter":  [
+                                                                         235,
+                                                                         235,
+                                                                         235
+                                                                     ],
+                                                   "gains":  [
+                                                                 3.048,
+                                                                 3.048,
+                                                                 3.002
+                                                             ],
+                                                   "blackRemoved":  7,
+                                                   "width":  1024,
+                                                   "height":  768,
+                                                   "flags":  [
+
+                                                             ],
+                                                   "warning":  null
+                                               },
+                   "02-plats/05-faience.jpg":  {
+                                                   "source":  "02-plats/05-faience.jpg",
+                                                   "key":  "37a9df69d06e7bc8864361c084639e5d8f59e0da26726c69f5ac359a849991da|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                   "outputSha256":  "abe455dde11f077879e4cceb603745bc83eb9cbe488bd466e80654f6b4abdb3f",
+                                                   "correct":  true,
+                                                   "copy":  false,
+                                                   "backdrop":  [
+                                                                    150,
+                                                                    150,
+                                                                    151
+                                                                ],
+                                                   "backdropAfter":  [
+                                                                         236,
+                                                                         236,
+                                                                         236
+                                                                     ],
+                                                   "gains":  [
+                                                                 2.732,
+                                                                 2.732,
+                                                                 2.692
+                                                             ],
+                                                   "blackRemoved":  3,
+                                                   "width":  1024,
+                                                   "height":  768,
+                                                   "flags":  [
+
+                                                             ],
+                                                   "warning":  null
+                                               },
+                   "02-plats/06-gres.jpg":  {
+                                                "source":  "02-plats/06-gres.jpg",
+                                                "key":  "0f59b0d0186864873ae71fce5a33b66293abe668f31f3f70b864430d6c47e093|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                "outputSha256":  "dfa6e62d5e4ad20cc27b3175c8faf0d3dda2c4a65c8dcb42dc2b75256ee401f2",
+                                                "correct":  true,
+                                                "copy":  false,
+                                                "backdrop":  [
+                                                                 223,
+                                                                 223,
+                                                                 225
+                                                             ],
+                                                "backdropAfter":  [
+                                                                      235,
+                                                                      235,
+                                                                      235
+                                                                  ],
+                                                "gains":  [
+                                                              1.134,
+                                                              1.134,
+                                                              1.112
+                                                          ],
+                                                "blackRemoved":  17,
+                                                "width":  1024,
+                                                "height":  768,
+                                                "flags":  [
+
+                                                          ],
+                                                "warning":  null
+                                            },
+                   "02-plats/07-gres.jpg":  {
+                                                "source":  "02-plats/07-gres.jpg",
+                                                "key":  "16f522dbcba11d9aeab76f8b5d516c552543304c95826bc7571c38dc849a7b51|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                "outputSha256":  "56ef69b591c65a6c157f2f92b5860df870bbcc1d863e48fa87d6b5d42653ac4b",
+                                                "correct":  true,
+                                                "copy":  false,
+                                                "backdrop":  [
+                                                                 224,
+                                                                 225,
+                                                                 231
+                                                             ],
+                                                "backdropAfter":  [
+                                                                      236,
+                                                                      235,
+                                                                      234
+                                                                  ],
+                                                "gains":  [
+                                                              1.121,
+                                                              1.11,
+                                                              1.046
+                                                          ],
+                                                "blackRemoved":  14.5,
+                                                "width":  1024,
+                                                "height":  768,
+                                                "flags":  [
+
+                                                          ],
+                                                "warning":  null
+                                            },
+                   "02-plats/08-faience.jpg":  {
+                                                   "source":  "02-plats/08-faience.jpg",
+                                                   "key":  "82459bbd10202234f6d072e14c66ab7031504b07704aae627a47a84bea8c6e96|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                   "outputSha256":  "f1f984b97f6b2c4e1f00026407bbfb69f7b286dabc67889284a1be5015b68292",
+                                                   "correct":  true,
+                                                   "copy":  false,
+                                                   "backdrop":  [
+                                                                    255,
+                                                                    255,
+                                                                    255
+                                                                ],
+                                                   "backdropAfter":  [
+                                                                         235,
+                                                                         235,
+                                                                         235
+                                                                     ],
+                                                   "gains":  [
+                                                                 0.837,
+                                                                 0.837,
+                                                                 0.837
+                                                             ],
+                                                   "blackRemoved":  20,
+                                                   "width":  1024,
+                                                   "height":  768,
+                                                   "flags":  [
+
+                                                             ],
+                                                   "warning":  null
+                                               },
+                   "03-vases/01-gres.jpg":  {
+                                                "source":  "03-vases/01-gres.jpg",
+                                                "key":  "b2d32b7b51d320da49c4d4a68d29325a55a1ba2d783f0fe7b5263f025fc73b9d|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                "outputSha256":  "8d20bd1ddd5048d64d9e6777f46e0674ada074d4994b88847a4c50178f6e018f",
+                                                "correct":  true,
+                                                "copy":  false,
+                                                "backdrop":  [
+                                                                 170,
+                                                                 170,
+                                                                 171
+                                                             ],
+                                                "backdropAfter":  [
+                                                                      235,
+                                                                      235,
+                                                                      235
+                                                                  ],
+                                                "gains":  [
+                                                              2.096,
+                                                              2.096,
+                                                              2.068
+                                                          ],
+                                                "blackRemoved":  17,
+                                                "width":  1024,
+                                                "height":  768,
+                                                "flags":  [
+
+                                                          ],
+                                                "warning":  null
+                                            },
+                   "03-vases/02-gres.jpg":  {
+                                                "source":  "03-vases/02-gres.jpg",
+                                                "key":  "e02b860bd544ea74f6fc6cb17732648a401384762d6bdc831dfe4df23363cab8|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                "outputSha256":  "97704bff8388314659a000efe08113c072290352fb448bd82199f9634580f933",
+                                                "correct":  true,
+                                                "copy":  false,
+                                                "backdrop":  [
+                                                                 188,
+                                                                 187,
+                                                                 189
+                                                             ],
+                                                "backdropAfter":  [
+                                                                      234,
+                                                                      234,
+                                                                      233
+                                                                  ],
+                                                "gains":  [
+                                                              1.671,
+                                                              1.691,
+                                                              1.651
+                                                          ],
+                                                "blackRemoved":  17,
+                                                "width":  1024,
+                                                "height":  768,
+                                                "flags":  [
+
+                                                          ],
+                                                "warning":  null
+                                            },
+                   "03-vases/03-gres.jpg":  {
+                                                "source":  "03-vases/03-gres.jpg",
+                                                "key":  "4cbcbc6d62022338af2fe8522d8889760e13b5b4b130e9fe96ba0ed243daf2de|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                "outputSha256":  "7abe5d55542846251bbf7ffb4861291da298f31344434bf91b40ec636e55c472",
+                                                "correct":  true,
+                                                "copy":  false,
+                                                "backdrop":  [
+                                                                 178,
+                                                                 178,
+                                                                 179
+                                                             ],
+                                                "backdropAfter":  [
+                                                                      236,
+                                                                      235,
+                                                                      236
+                                                                  ],
+                                                "gains":  [
+                                                              1.88,
+                                                              1.88,
+                                                              1.857
+                                                          ],
+                                                "blackRemoved":  11,
+                                                "width":  1024,
+                                                "height":  768,
+                                                "flags":  [
+
+                                                          ],
+                                                "warning":  null
+                                            },
+                   "03-vases/04-gres.jpg":  {
+                                                "source":  "03-vases/04-gres.jpg",
+                                                "key":  "d832ff1e647c6df90d4464ebf70cb4f659f1a93438f9dca1aac2a5bae143a3d1|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                "outputSha256":  "319b9e22ae542b7552c1d198fe0cc381f9f856a2a507994410d5bfae3bcd6d4a",
+                                                "correct":  true,
+                                                "copy":  false,
+                                                "backdrop":  [
+                                                                 171,
+                                                                 171,
+                                                                 173
+                                                             ],
+                                                "backdropAfter":  [
+                                                                      235,
+                                                                      236,
+                                                                      235
+                                                                  ],
+                                                "gains":  [
+                                                              2.052,
+                                                              2.052,
+                                                              2
+                                                          ],
+                                                "blackRemoved":  8,
+                                                "width":  1024,
+                                                "height":  768,
+                                                "flags":  [
+
+                                                          ],
+                                                "warning":  null
+                                            },
+                   "04-autres-divers/01-faience.jpg":  {
+                                                           "source":  "04-autres-divers/01-faience.jpg",
+                                                           "key":  "4a0467dc42a4bd09a1f564a5e8d5801e87c7d478dddfff38faec5560d5056da3|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                           "outputSha256":  "9107448fd4a9a0120726c054515601c625357bed23d1759e61b60a5e6a0e027d",
+                                                           "correct":  true,
+                                                           "copy":  false,
+                                                           "backdrop":  [
+                                                                            172,
+                                                                            172,
+                                                                            174
+                                                                        ],
+                                                           "backdropAfter":  [
+                                                                                 235,
+                                                                                 236,
+                                                                                 236
+                                                                             ],
+                                                           "gains":  [
+                                                                         2.014,
+                                                                         2.014,
+                                                                         1.963
+                                                                     ],
+                                                           "blackRemoved":  0,
+                                                           "width":  1024,
+                                                           "height":  768,
+                                                           "flags":  [
+
+                                                                     ],
+                                                           "warning":  null
+                                                       },
+                   "04-autres-divers/02-faience.jpg":  {
+                                                           "source":  "04-autres-divers/02-faience.jpg",
+                                                           "key":  "659b7a1e8f88c2147ee9b1cb2da1238776229cf82f9004c96c29f9ba726b2318|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                           "outputSha256":  "bd643e1d1c77aec0185946cbea2135d43f61be8f0cf4ae95fb4d0d92ff9f35cf",
+                                                           "correct":  true,
+                                                           "copy":  false,
+                                                           "backdrop":  [
+                                                                            159,
+                                                                            160,
+                                                                            164
+                                                                        ],
+                                                           "backdropAfter":  [
+                                                                                 234,
+                                                                                 235,
+                                                                                 234
+                                                                             ],
+                                                           "gains":  [
+                                                                         2.409,
+                                                                         2.376,
+                                                                         2.249
+                                                                     ],
+                                                           "blackRemoved":  6,
+                                                           "width":  1024,
+                                                           "height":  768,
+                                                           "flags":  [
+
+                                                                     ],
+                                                           "warning":  null
+                                                       },
+                   "04-autres-divers/03-faience.jpg":  {
+                                                           "source":  "04-autres-divers/03-faience.jpg",
+                                                           "key":  "eaa0bf271a33c17f06c0b5fadbe592dbcb840da2ffb1348d5d30785d0cff4abd|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                           "outputSha256":  "81c1cf566a71bb0558b9b56183ffac032b8dc547dd6d092b52db6a8cbe801a0f",
+                                                           "correct":  true,
+                                                           "copy":  false,
+                                                           "backdrop":  [
+                                                                            178,
+                                                                            179,
+                                                                            179
+                                                                        ],
+                                                           "backdropAfter":  [
+                                                                                 235,
+                                                                                 235,
+                                                                                 235
+                                                                             ],
+                                                           "gains":  [
+                                                                         1.896,
+                                                                         1.872,
+                                                                         1.872
+                                                                     ],
+                                                           "blackRemoved":  20,
+                                                           "width":  1024,
+                                                           "height":  768,
+                                                           "flags":  [
+
+                                                                     ],
+                                                           "warning":  null
+                                                       },
+                   "04-autres-divers/04-gres.jpg":  {
+                                                        "source":  "04-autres-divers/04-gres.jpg",
+                                                        "key":  "77cff9f8f09e22489437ad126dfc9e9cf397994e7fbf0107cd3b9a3ac9804847|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                        "outputSha256":  "0626f0ec95f610a85ae74dda42017cb5400cf850dd3a7f460e98ee6e0c60b488",
+                                                        "correct":  true,
+                                                        "copy":  false,
+                                                        "backdrop":  [
+                                                                         186,
+                                                                         186,
+                                                                         187
+                                                                     ],
+                                                        "backdropAfter":  [
+                                                                              236,
+                                                                              235,
+                                                                              236
+                                                                          ],
+                                                        "gains":  [
+                                                                      1.699,
+                                                                      1.699,
+                                                                      1.678
+                                                                  ],
+                                                        "blackRemoved":  6.5,
+                                                        "width":  1024,
+                                                        "height":  768,
+                                                        "flags":  [
+
+                                                                  ],
+                                                        "warning":  null
+                                                    },
+                   "04-autres-divers/05-faience.jpg":  {
+                                                           "source":  "04-autres-divers/05-faience.jpg",
+                                                           "key":  "46925e72f3132d2284ac2724292343f7e7d1a497ecd7a55464084325a20f1e62|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                           "outputSha256":  "0881ae41820d2955aeea186e0c6123c3a5cd16f63a90149983f12b7d70f74fb0",
+                                                           "correct":  true,
+                                                           "copy":  false,
+                                                           "backdrop":  [
+                                                                            167,
+                                                                            167,
+                                                                            169
+                                                                        ],
+                                                           "backdropAfter":  [
+                                                                                 236,
+                                                                                 235,
+                                                                                 236
+                                                                             ],
+                                                           "gains":  [
+                                                                         2.167,
+                                                                         2.167,
+                                                                         2.11
+                                                                     ],
+                                                           "blackRemoved":  10,
+                                                           "width":  1024,
+                                                           "height":  768,
+                                                           "flags":  [
+
+                                                                     ],
+                                                           "warning":  null
+                                                       },
+                   "04-autres-divers/06-gres.jpg":  {
+                                                        "source":  "04-autres-divers/06-gres.jpg",
+                                                        "key":  "f192d81e77dfb3b5455d7a126f9613557a4d4c7a3f1d4fae4a34298413c8dac1|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                        "outputSha256":  "61fcfb1bbe8f84477ff37c7bcbf93ddcd1ead3c62335436b524de2bb306f876e",
+                                                        "correct":  true,
+                                                        "copy":  false,
+                                                        "backdrop":  [
+                                                                         152,
+                                                                         152,
+                                                                         154
+                                                                     ],
+                                                        "backdropAfter":  [
+                                                                              234,
+                                                                              235,
+                                                                              235
+                                                                          ],
+                                                        "gains":  [
+                                                                      2.647,
+                                                                      2.647,
+                                                                      2.572
+                                                                  ],
+                                                        "blackRemoved":  0.5,
+                                                        "width":  1024,
+                                                        "height":  768,
+                                                        "flags":  [
+
+                                                                  ],
+                                                        "warning":  null
+                                                    },
+                   "04-autres-divers/07-gres.jpg":  {
+                                                        "source":  "04-autres-divers/07-gres.jpg",
+                                                        "key":  "5fd0954b31ce2d69bbb6a4fa8ade5b2dd13afc57279c22e3456b49d4a4094fbe|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                        "outputSha256":  "fa0e73c97b549ad72133f22f84c28376af3dab665302cc701bf8a3156c6ddfc3",
+                                                        "correct":  true,
+                                                        "copy":  false,
+                                                        "backdrop":  [
+                                                                         176,
+                                                                         175,
+                                                                         178
+                                                                     ],
+                                                        "backdropAfter":  [
+                                                                              235,
+                                                                              235,
+                                                                              236
+                                                                          ],
+                                                        "gains":  [
+                                                                      1.914,
+                                                                      1.938,
+                                                                      1.866
+                                                                  ],
+                                                        "blackRemoved":  0,
+                                                        "width":  1024,
+                                                        "height":  768,
+                                                        "flags":  [
+
+                                                                  ],
+                                                        "warning":  null
+                                                    },
+                   "04-autres-divers/08-faience.jpg":  {
+                                                           "source":  "04-autres-divers/08-faience.jpg",
+                                                           "key":  "bb75897bb645a796cfdfdd62bd3f51ff649ae8b1f5d43344aad1e8bb8b3139ae|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                           "outputSha256":  "c717bea46fe4b94a2cbc4e9de1e28024262b6dd0f1f4a39dca7002d170d833c0",
+                                                           "correct":  true,
+                                                           "copy":  false,
+                                                           "backdrop":  [
+                                                                            191,
+                                                                            191,
+                                                                            193
+                                                                        ],
+                                                           "backdropAfter":  [
+                                                                                 236,
+                                                                                 236,
+                                                                                 236
+                                                                             ],
+                                                           "gains":  [
+                                                                         1.605,
+                                                                         1.605,
+                                                                         1.568
+                                                                     ],
+                                                           "blackRemoved":  11,
+                                                           "width":  1024,
+                                                           "height":  768,
+                                                           "flags":  [
+
+                                                                     ],
+                                                           "warning":  null
+                                                       },
+                   "04-autres-divers/09-gres.jpg":  {
+                                                        "source":  "04-autres-divers/09-gres.jpg",
+                                                        "key":  "0e44794c91560c7fa6d9a210fc30b4dc57b3b299950c37ca7bcec53b9570ff32|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                        "outputSha256":  "3661c7dc6aebd4b8fd4052bf65469c3e1e27b080ba0aa88e38fd0617173650f7",
+                                                        "correct":  true,
+                                                        "copy":  false,
+                                                        "backdrop":  [
+                                                                         189,
+                                                                         189,
+                                                                         190
+                                                                     ],
+                                                        "backdropAfter":  [
+                                                                              235,
+                                                                              235,
+                                                                              236
+                                                                          ],
+                                                        "gains":  [
+                                                                      1.634,
+                                                                      1.634,
+                                                                      1.615
+                                                                  ],
+                                                        "blackRemoved":  2,
+                                                        "width":  1024,
+                                                        "height":  768,
+                                                        "flags":  [
+
+                                                                  ],
+                                                        "warning":  null
+                                                    }
+               }
+}
