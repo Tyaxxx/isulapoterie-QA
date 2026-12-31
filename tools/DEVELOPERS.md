@@ -21,6 +21,8 @@ tools/
   correct-photos.ps1       photo correction + SETTINGS block
   PhotoCorrection.cs       correction engine (C#, compiled at run time)
   generate-photos.ps1      generates website/photos/photos.js
+  build-photos.ps1         rebuilds website/photos from the photos sent from the Mac (GitHub Actions)
+  correction-state.seed.json  record of the 42 first photos, used by build-photos.ps1 the first time
   generate-crackle.mjs     generates the crackle texture (Node.js)
   browser.ps1              renders pages to PNG with Edge, Chrome or Brave (image exports)
   .cache/                  generated: record of photos already corrected (not versioned)
@@ -79,6 +81,18 @@ then open http://localhost:8000.
 
 `.github/workflows/pages.yml` publishes the `website/` folder to GitHub Pages on every push to `main` (QA site: https://tyaxxx.github.io/isulapoterie-QA/). Nothing else in the repository is published.
 
+**Photos are published from another repository**, [isulapoterie-photos](https://github.com/Tyaxxx/isulapoterie-photos) (private; its README has the setup). Someone adds photos on a Mac and approves them in two steps:
+
+1. its workflow checks out this repository, runs `tools/build-photos.ps1` and commits `website/photos` here (QA);
+2. after approval, it copies `website/photos` from QA to [isulapoterie-prod](https://github.com/Tyaxxx/isulapoterie-prod), which has the same layout and publishes https://isulapoterie.com.
+
+So:
+
+- **Never commit `website/photos` from a PC**: it would undo photos sent from the Mac. After a local trial with `update-photos.bat`, run `git restore website/photos` and `git clean -fd website/photos`, then `git pull`.
+- `website/photos/source.json` (commit the photos come from) and `website/photos/.correction-state.json` (record of the corrections) are written by that workflow. Do not edit them.
+- `build-photos.ps1` receives photos that are not trusted and runs next to a key that can write here. It must not run anything from the photos folder.
+- The workflow refuses to publish on production if the form of `photos.js` changes: update its check together with `generate-photos.ps1`.
+
 Note: `photo-sources/` (the originals) is not versioned, so it never ends up in a public repository.
 
 ## Files not versioned (`.gitignore`)
@@ -105,7 +119,7 @@ Tests (Node.js 20 or later, `node:test`, no dependency):
 node --test tests/
 ```
 
-`tests/generate-photos.test.mjs` tests the `photos.js` generator. `tests/correct-photos.test.mjs` tests the correction on synthetic images created by `tests/images.ps1`, then on the 42 real photos. `tests/generate-crackle.test.mjs` tests the crackle texture generator (seamless tile, no dangling crack, published copy identical to the master).
+`tests/generate-photos.test.mjs` tests the `photos.js` generator. `tests/correct-photos.test.mjs` tests the correction on synthetic images created by `tests/images.ps1`, then on the 42 real photos. `tests/build-photos.test.mjs` tests the build used by GitHub Actions, on copies of the real photos. `tests/generate-crackle.test.mjs` tests the crackle texture generator (seamless tile, no dangling crack, published copy identical to the master).
 
 ### Crackle texture
 

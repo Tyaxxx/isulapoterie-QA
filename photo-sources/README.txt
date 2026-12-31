@@ -71,6 +71,10 @@ of its name, just before .jpg:
 4. ADD, REMOVE, RENAME, REORDER
 -------------------------------
 
+This folder is for trying photos on this computer. The photos of the online
+website come from the "Photos Isula Poterie" folder on the Mac (see
+LISEZ-MOI there). It uses the same names, but refuses .webp photos.
+
 - Add a photo: copy it into the right folder and name it as above.
 - Remove a photo: delete the file (or move it out of "photo-sources").
   Its copy disappears from the website too.
@@ -107,5 +111,5 @@ The first time, Windows may show "Windows protected your PC": click
 - Photograph the pieces on the same light paper, without letting them
   touch the edges of the photo: the correction measures the backdrop along
   the edges.
-- An update only changes the website on this computer. To put it online, see
-  "Put your changes online" in README.md, in the main folder.
+- An update only changes the website on this computer. Photos are put online
+  from the Mac: see "Put your changes online" in README.md, in the main folder.

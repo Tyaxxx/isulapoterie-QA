@@ -160,7 +160,8 @@
   </div>
 </dialog>
 
-<script src="photos/photos.js"></script>
+<!-- The list of photos is never taken from the browser's cache: a new photo shows at once. -->
+<script>document.write('<script src="photos/photos.js?t=' + Date.now() + '"><\/script>');</script>
 <script src="assets/js/site.js?v=9" defer></script>
 </body>
 </html>

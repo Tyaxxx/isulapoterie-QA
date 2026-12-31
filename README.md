@@ -7,7 +7,7 @@ You don't need any technical skills: most tasks are a **double-click** on one of
 
 | I want to... | Double-click |
 |---|---|
-| Update the website after changing photos | **`update-photos`** |
+| Try new photos on this computer | **`update-photos`** |
 | Look at the website on this computer | **`preview-website`** |
 | Create the business card image | **`export-business-card`** |
 | Recreate the logo images | **`export-logos`** |
@@ -17,6 +17,10 @@ Windows may show the names with `.bat` at the end: it is the same file.
 **The first time**, Windows may say "Windows protected your PC". Click **More info**, then **Run anyway**.
 
 ## Add, replace or remove photos
+
+**To put photos online**, use the `Photos Isula Poterie` folder on the Mac: double-click **`LISEZ-MOI`** (in French), then **`Publier`**.
+
+The steps below only **try** photos on this computer.
 
 1. Open the **`photo-sources`** folder, then the category: bowls (`01-bols-coupelles`), plates (`02-plats`), vases (`03-vases`) or other (`04-autres-divers`).
 2. **To add a photo**, copy it there and name it with a number and the material, for example `09-gres.jpg` or `10-faience.jpg`. The number sets its position on the page. The material becomes the caption.
@@ -30,7 +34,9 @@ More help (new category, order, captions): open `README` in the `photo-sources` 
 
 ## Put your changes online
 
-The steps above only change the website **on this computer**. To put it online, ask the person who manages the website to "push the changes to GitHub". The online version updates about a minute later:
+Photos go online with **`Publier`**, on the Mac. It updates the test website first, then the real one (https://isulapoterie.com) once you approve.
+
+For any other change, ask the person who manages the website. The test website is here:
 
 https://tyaxxx.github.io/isulapoterie-QA/
 
