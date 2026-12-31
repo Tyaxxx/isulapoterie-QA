@@ -842,6 +842,35 @@
                                                              ],
                                                    "warning":  null
                                                },
+                   "02-plats/09-gres.jpg":  {
+                                                "source":  "02-plats/09-gres.jpeg",
+                                                "key":  "ac93fde19f0f8d5ab6e1e37d66902c3fb1ea034a97bc76f971cf9194a95e30c3|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
+                                                "outputSha256":  "23b45ed628498ba6633c0eb89b61469b72119d4fe68251a05cf8e2b5a22965ea",
+                                                "correct":  true,
+                                                "copy":  false,
+                                                "backdrop":  [
+                                                                 242,
+                                                                 235,
+                                                                 227
+                                                             ],
+                                                "backdropAfter":  [
+                                                                      233,
+                                                                      231,
+                                                                      225
+                                                                  ],
+                                                "gains":  [
+                                                              0.939,
+                                                              1.004,
+                                                              1.086
+                                                          ],
+                                                "blackRemoved":  10,
+                                                "width":  4032,
+                                                "height":  3024,
+                                                "flags":  [
+
+                                                          ],
+                                                "warning":  null
+                                            },
                    "03-vases/01-gres.jpg":  {
                                                 "source":  "03-vases/01-gres.jpg",
                                                 "key":  "b2d32b7b51d320da49c4d4a68d29325a55a1ba2d783f0fe7b5263f025fc73b9d|576ff4bdb53ee20ccf674f64e60ce0654c2a833965d98beeb2f7763a4f76c121|True",
